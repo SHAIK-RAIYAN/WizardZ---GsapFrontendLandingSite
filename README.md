@@ -59,6 +59,7 @@ GsapFrontendSite
 ├── tailwind.config.js   # Tailwind configuration
 └── vite.config.js       # Vite configuration
 
+```
 
 
 ## 🧩 Animation Architecture
@@ -83,14 +84,9 @@ This project moves away from standard CSS transitions in favor of imperative Jav
 
 ## 👤 Author
 
-**Shaik Raiyan**
-
-  * [Portfolio](https://shaikraiyan.me/)
-  * [LinkedIn](https://www.linkedin.com/in/shaik-raiyan/)
-  * [GitHub](https://github.com/SHAIK-RAIYAN/)
-
+[**Shaik Raiyan**](https://shaikraiyan.me/)
+  
 -----
 
 *Built with ❤️ by Shaik Raiyan.*
 
-```
